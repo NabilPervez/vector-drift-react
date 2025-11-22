@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>geometry-wars-web</title>
+</head>
+
+<body>
+  <div id="app"></div>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="health-bar">HP: 100%</div>
+    <div id="score">Score: 0</div>
+    <div id="level">Level: 1</div>
+  </div>
+
+  <!-- Upgrade Modal -->
+  <div id="upgrade-modal" class="hidden">
+    <h2>SYSTEM UPGRADE DETECTED</h2>
+    <div id="upgrade-container"></div>
+  </div>
+
+  <!-- Game Over Modal -->
+  <div id="game-over-modal" class="hidden">
+    <h1 id="game-over-title">GAME OVER</h1>
+    <div id="game-over-stats">
+      <p id="final-score">Score: 0</p>
+    </div>
+    <button id="restart-btn">RE-INITIALIZE</button>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

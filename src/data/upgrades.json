@@ -1,0 +1,170 @@
+[
+  {
+    "id": "spread_shot",
+    "name": "Spread Shot",
+    "description": "Adds 1 additional projectile fired at a 15 degree angle.",
+    "type": "weapon",
+    "rarity": "common",
+    "statModifiers": { "projectileCount": 1, "spread": 15 }
+  },
+  {
+    "id": "twin_blaster",
+    "name": "Twin Blaster",
+    "description": "Fires a second projectile parallel to the main gun.",
+    "type": "weapon",
+    "rarity": "rare",
+    "statModifiers": { "projectileCount": 1, "parallel": true }
+  },
+  {
+    "id": "rear_guard",
+    "name": "Rear Guard",
+    "description": "Automatically fires a bullet directly backward.",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "statModifiers": { "rearFire": true }
+  },
+  {
+    "id": "rapid_fire",
+    "name": "Rapid Fire",
+    "description": "Increases fire rate by 15%.",
+    "type": "stat",
+    "rarity": "common",
+    "statModifiers": { "fireRate": 0.15 }
+  },
+  {
+    "id": "high_velocity",
+    "name": "High Velocity",
+    "description": "Projectiles travel 30% faster.",
+    "type": "stat",
+    "rarity": "common",
+    "statModifiers": { "projectileSpeed": 0.30 }
+  },
+  {
+    "id": "impact_rounds",
+    "name": "Impact Rounds",
+    "description": "Projectiles knock enemies back further on hit.",
+    "type": "stat",
+    "rarity": "common",
+    "statModifiers": { "knockback": 0.5 }
+  },
+  {
+    "id": "piercing_shot",
+    "name": "Piercing Shot",
+    "description": "Projectiles pass through one enemy before destroying.",
+    "type": "weapon",
+    "rarity": "rare",
+    "statModifiers": { "pierce": 1 }
+  },
+  {
+    "id": "split_shot",
+    "name": "Split Shot",
+    "description": "Projectiles split into two smaller bullets upon impact.",
+    "type": "weapon",
+    "rarity": "legendary",
+    "statModifiers": { "split": true }
+  },
+  {
+    "id": "homing_missiles",
+    "name": "Homing Missiles",
+    "description": "Projectiles slightly steer towards enemies.",
+    "type": "weapon",
+    "rarity": "rare",
+    "statModifiers": { "homing": 0.1 }
+  },
+  {
+    "id": "orb_magnet",
+    "name": "Orb Magnet",
+    "description": "Increases XP orb collection radius by 50%.",
+    "type": "utility",
+    "rarity": "common",
+    "statModifiers": { "magnetRadius": 0.5 }
+  },
+  {
+    "id": "hull_plating",
+    "name": "Hull Plating",
+    "description": "Increases Max HP by 1 heart.",
+    "type": "defense",
+    "rarity": "common",
+    "statModifiers": { "maxHp": 1 }
+  },
+  {
+    "id": "shield_generator",
+    "name": "Shield Generator",
+    "description": "Adds a recharging shield that absorbs 1 hit every 10 seconds.",
+    "type": "defense",
+    "rarity": "rare",
+    "statModifiers": { "shield": true }
+  },
+  {
+    "id": "vampirism",
+    "name": "Vampirism",
+    "description": "1% chance to heal 1 HP when killing an enemy.",
+    "type": "defense",
+    "rarity": "legendary",
+    "statModifiers": { "lifesteal": 0.01 }
+  },
+  {
+    "id": "thorns",
+    "name": "Thorns",
+    "description": "Enemies take damage when touching your ship.",
+    "type": "defense",
+    "rarity": "uncommon",
+    "statModifiers": { "thorns": 10 }
+  },
+  {
+    "id": "afterburner",
+    "name": "Afterburner",
+    "description": "Increases movement speed by 10%.",
+    "type": "stat",
+    "rarity": "common",
+    "statModifiers": { "moveSpeed": 0.10 }
+  },
+  {
+    "id": "nova_blast",
+    "name": "Nova Blast",
+    "description": "Triggers an explosion when taking damage.",
+    "type": "defense",
+    "rarity": "rare",
+    "statModifiers": { "novaOnHit": true }
+  },
+  {
+    "id": "sniper_module",
+    "name": "Sniper Module",
+    "description": "Increases damage by 50% but reduces fire rate by 10%.",
+    "type": "stat",
+    "rarity": "uncommon",
+    "statModifiers": { "damage": 0.5, "fireRate": -0.10 }
+  },
+  {
+    "id": "shotgun_module",
+    "name": "Shotgun Module",
+    "description": "Fires 5 bullets at once but greatly reduces range.",
+    "type": "weapon",
+    "rarity": "legendary",
+    "statModifiers": { "projectileCount": 4, "spread": 45, "range": -0.5 }
+  },
+  {
+    "id": "orbitals",
+    "name": "Orbitals",
+    "description": "Two spinning orbs circle the ship, damaging enemies they touch.",
+    "type": "weapon",
+    "rarity": "rare",
+    "statModifiers": { "orbitals": 2 }
+  },
+  {
+    "id": "ghost_drive",
+    "name": "Ghost Drive",
+    "description": "15% chance to dodge incoming damage.",
+    "type": "defense",
+    "rarity": "rare",
+    "statModifiers": { "dodge": 0.15 }
+  },
+  {
+    "id": "growth_ray",
+    "name": "Growth Ray",
+    "description": "Projectiles grow in size and damage the further they travel.",
+    "type": "weapon",
+    "rarity": "legendary",
+    "statModifiers": { "growth": true }
+  }
+]

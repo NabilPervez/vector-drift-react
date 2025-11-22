@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #050505;
+  font-family: 'Inter', sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: #00FFFF;
+  font-size: 20px;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+#upgrade-modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #00FFFF;
+  z-index: 10;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.upgrade-card {
+  border: 1px solid #00FFFF;
+  padding: 20px;
+  margin: 10px;
+  width: 200px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.upgrade-card:hover {
+  background: rgba(0, 255, 255, 0.1);
+}
+
+.upgrade-card h3 {
+  margin-top: 0;
+  color: #FFFF00;
+}
+
+#game-over-modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #FF0055;
+  z-index: 20;
+}
+
+#game-over-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #FF0055;
+}
+
+#restart-btn {
+  padding: 15px 40px;
+  background: transparent;
+  border: 2px solid #00FFFF;
+  color: #00FFFF;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+#restart-btn:hover {
+  background: #00FFFF;
+  color: #000;
+  box-shadow: 0 0 20px #00FFFF;
+}
